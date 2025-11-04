@@ -1,0 +1,272 @@
+/* Paste your CSS here exactly */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: grey;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #0d0d0d;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+ 
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(ellipse at 20% 20%, rgba(51, 51, 153, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(255, 94, 98, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 40% 60%, rgba(255, 153, 102, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 40%, rgba(255, 0, 204, 0.3) 0%, transparent 50%);
+  z-index: -1;
+  animation: nebulaFloat 25s ease-in-out infinite;
+}
+@keyframes nebulaFloat {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    filter: hue-rotate(0deg) blur(0px);
+  }
+  33% {
+    transform: scale(1.1) rotate(120deg);
+    filter: hue-rotate(90deg) blur(2px);
+  }
+  66% {
+    transform: scale(0.9) rotate(240deg);
+    filter: hue-rotate(180deg) blur(4px);
+  }
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px;
+  max-width: 1100px;
+  margin: auto;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #fff;
+  text-decoration: none;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #ffeb3b;
+}
+.hero {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 0 20px;
+  color: white;
+}
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.hero-content span {
+  color: #ffeb3b;
+}
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: white;
+  color: #de6262;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ffeb3b;
+  color: #333;
+}
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+}
+.card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+.card h1 {
+  color: #de6262;
+}
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+.input-group input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #de6262;
+  width: 200px;
+}
+.input-group button {
+  background: #de6262;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.input-group button:hover {
+  background: #ff7043;
+}
+.dog-display img {
+  margin-top: 20px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: transform 0.4s;
+}
+.dog-display img:hover {
+  transform: scale(1.05);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 16px;
+}
+.contact-form button {
+  background: #de6262;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background: #ff7043;
+}
+.success {
+  color: green;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  margin-top: auto;
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+.social-links {
+    margin-top: 40px;
+    text-align: center;
+}
+.social-links h2 {
+  color: #de6262;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+.social-links .icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+.social-links a.facebook {
+  background: #3b5998;
+}
+.social-links a.instagram {
+  background: radial-gradient(circle at 30% 30%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+.social-links a.twitter {
+  background: #1DA1F2;
+}
+.social-links a:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.typewriter {
+  font-size: 2.5em;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #ffcc00;  
+  color: white;
+  animation: typing 4s steps(30,end) infinite, blink 0.75s step-end infinite;
+}
+.typewriter span {
+  color: #ffcc00;
+  font-weight: 700;
+}
+@keyframes typing {
+  0% { width: 0; }
+  40% { width: 23ch;  }
+  60% { width: 23ch; }
+  100% { width: 0; }
+}
+@keyframes blink {
+  50% { border-color: transparent; }
+}
